@@ -2,20 +2,20 @@ import numpy as np
 
 N_STORES = 5
 N_ITEMS = 25
-DAYS = 1230
+DAYS = 730
 RANDOM_SEED = 42
 
 TEST_SIZE = 0.2
 MODEL_PARAMS = {
     'random_forest': {
         'n_estimators': 100,
-        'max_depth': 12,
+        'max_depth': 15,
         'random_state': RANDOM_SEED,
         'n_jobs': -1
     },
     'xgboost': {
         'n_estimators': 100,
-        'max_depth': 6,
+        'max_depth': 8,
         'learning_rate': 0.1,
         'random_state': RANDOM_SEED
     }
